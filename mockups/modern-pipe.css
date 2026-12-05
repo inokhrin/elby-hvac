@@ -43,7 +43,7 @@
     z-index: 1;
 }
 
-.modern.pipe-version .service-list article {
+.modern.pipe-version .service-list .service-card {
     padding: 8px 8px 24px;
 }
 

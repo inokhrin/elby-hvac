@@ -31,11 +31,14 @@ jobs:
         run: |
           mkdir -p _site/mockups _site/content/images _site/content/current-homepage_files _site/fonts/Source_Serif_4
           cp preview/index.html _site/index.html
-          cp mockups/vintage.html mockups/modern.html mockups/style.css _site/mockups/
+          cp mockups/vintage.html mockups/modern.html mockups/services.html mockups/reviews.html mockups/style.css _site/mockups/
           cp mockups/vintage-pipe.html mockups/vintage-pipe.css mockups/vintage-pipe.js _site/mockups/
           cp mockups/vintage-pipe-v2.html _site/mockups/
           cp mockups/modern-pipe.html mockups/modern-pipe.css _site/mockups/
-          cp 'content/images/logo.PNG' 'content/images/logo-cream.PNG' 'content/images/Cabinet Photo Sticker Removal.png' 'content/images/4.jpg' 'content/images/work pic 2.jpg' 'content/images/WhatsApp Image 2026-05-13 at 9.02.05 AM (3).jpeg' _site/content/images/
+          cp 'content/images/logo.PNG' 'content/images/logo-cream.PNG' 'content/images/4.jpg' 'content/images/work pic 2.jpg' 'content/images/WhatsApp Image 2026-05-13 at 9.02.05 AM (3).jpeg' _site/content/images/
+          cp content/images/5.jpg content/images/6.jpg 'content/images/WhatsApp Image 2026-04-27 at 4.19.40 PM (2).JPG' 'content/images/WhatsApp Image 2026-03-16 at 3.15.12 PM (3).jpeg' _site/content/images/
+          cp content/images/7.png content/images/8.webp content/images/9.webp content/images/10.webp _site/content/images/
+          cp content/images/7.png '_site/content/images/Cabinet Photo Sticker Removal.png'
           cp content/current-homepage_files/i04exa9ltbidveiv72bknd5ac4s3_8bOd.webp _site/content/current-homepage_files/
           cp fonts/NotoSans-VariableFont_wdth,wght.ttf fonts/NotoSans-OFL.txt _site/fonts/
           cp fonts/Source_Serif_4/SourceSerif4-VariableFont_opsz,wght.ttf _site/fonts/Source_Serif_4/

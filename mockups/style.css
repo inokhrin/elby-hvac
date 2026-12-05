@@ -532,7 +532,7 @@ footer a {
     margin-bottom: 0
 }
 
-:is(.vintage, .modern) .services-link {
+:is(.vintage, .modern) :is(.services-link, .reviews-link) {
     display: inline-flex;
     align-items: center;
     gap: 14px;
@@ -791,7 +791,7 @@ footer a {
     background: #f2f6f8
 }
 
-.modern .service-list article {
+.modern .service-list :is(article, .service-card) {
     border: 1px solid var(--line);
     padding: 26px;
     border-radius: 5px
@@ -801,13 +801,29 @@ footer a {
     border-radius: 3px
 }
 
+.modern .service-card {
+    text-decoration: none;
+    font-weight: inherit
+}
+
+.modern .service-card h3 {
+    color: var(--blue);
+    text-decoration: underline
+}
+
+@media (hover: hover) {
+    .modern .service-card:hover {
+        background: var(--paper)
+    }
+}
+
 .modern .offers {
-    background: #edf4f8;
+    background: var(--gold);
     border-left: 0
 }
 
 .modern .offers strong {
-    color: #076ba4
+    color: var(--ink)
 }
 
 .modern .about {
@@ -1178,8 +1194,196 @@ footer a {
         font-size: 10px
     }
 
-    .modern .service-list article {
+    .modern .service-list :is(article, .service-card) {
         padding: 22px
+    }
+}
+
+/* Readable text and accessible link targets for the modern concept. */
+.modern .hero a:focus-visible,
+.modern footer a:focus-visible {
+    outline-color: #fff
+}
+
+.modern .utility,
+.modern .eyebrow,
+.modern .emergency,
+.modern .hero-photo figcaption,
+.modern .offers span,
+.modern .offers a,
+.modern :is(.quotes, .review-list) figcaption,
+.modern .contact address,
+.modern .contact address strong,
+.modern footer span,
+.modern footer a {
+    font-size: 14px
+}
+
+.modern .utility a,
+.modern .site-header nav a,
+.modern .header-call,
+.modern .phone,
+.modern .services-link,
+.modern .offers a,
+.modern footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px
+}
+
+.modern .contact address>a {
+    display: flex;
+    align-items: center;
+    min-height: 44px
+}
+
+@media (max-width: 650px) {
+    .modern .utility .wrap {
+        align-items: center
+    }
+
+    .modern .site-header nav {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        font-size: 14px
+    }
+
+    .modern .site-header nav a {
+        justify-content: center
+    }
+
+    .modern .credentials .wrap {
+        font-size: 14px
+    }
+}
+
+.page-intro {
+    background: var(--blue);
+    color: white;
+    padding-block: clamp(24px, 3vw, 40px)
+}
+
+.page-intro p {
+    margin-top: 8px
+}
+
+.page-intro a:focus-visible {
+    outline-color: white
+}
+
+.modern .review-rating {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--gold);
+    line-height: 1.25
+}
+
+.review-rating::before {
+    content: "★★★★★"
+}
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(24px, 5vw, 64px);
+    margin-block: 0;
+    padding: clamp(24px, 4vw, 48px) 0;
+    list-style: none
+}
+
+.review-list li {
+    padding-block: 20px 24px;
+    border-top: 1px solid var(--line)
+}
+
+.review-list figcaption {
+    margin-top: 12px;
+    font-weight: 700
+}
+
+@media (max-width: 650px) {
+    .review-list {
+        grid-template-columns: 1fr
+    }
+}
+
+.service-nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: clamp(8px, 2.5vw, 32px);
+    margin-top: 16px
+}
+
+.service-nav .services-link {
+    margin-top: 0;
+    font-size: clamp(.9rem, 4vw, 1rem);
+    font-weight: 750
+}
+
+.service-nav a:focus-visible {
+    outline-color: white
+}
+
+.service-detail {
+    border-bottom: 1px solid var(--line)
+}
+
+.service-detail:nth-of-type(even) {
+    background: var(--paper)
+}
+
+.service-copy {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 28px
+}
+
+.service-copy ul {
+    margin: 0;
+    padding-inline-start: 24px
+}
+
+.service-detail li + li {
+    margin-top: 8px
+}
+
+.service-photos {
+    display: grid;
+    gap: clamp(12px, 2vw, 24px)
+}
+
+.service-photos img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 3px
+}
+
+@media (min-width: 481px) and (max-width: 820px) {
+    .service-photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .service-photos img:first-child:nth-last-child(3) {
+        grid-column: 1 / -1;
+        aspect-ratio: 2 / 1
+    }
+}
+
+@media (min-width: 821px) {
+    .service-copy {
+        grid-template-columns: 1fr 1fr;
+        column-gap: clamp(24px, 5vw, 64px)
+    }
+
+    .service-copy h2 {
+        grid-column: 1 / -1
+    }
+
+    .service-photos {
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(0, 1fr)
     }
 }
 
@@ -1200,5 +1404,42 @@ footer a {
 @media(max-width:650px) {
     .editorial .seal {
         font-size: 14px
+    }
+}
+.modern .site-header--updated nav {
+    align-items: center;
+    gap: 20px
+}
+
+.modern .site-header--updated nav a {
+    white-space: nowrap
+}
+
+@media (max-width: 1000px) {
+    .modern .site-header--updated {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-block: 15px
+    }
+
+    .modern .site-header--updated .brand {
+        margin: 0
+    }
+
+    .modern .site-header--updated nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px 18px
+    }
+
+    .modern .site-header--updated .header-call {
+        display: inline-flex
+    }
+}
+
+@media (max-width: 650px) {
+    .modern .site-header--updated nav {
+        display: flex
     }
 }
