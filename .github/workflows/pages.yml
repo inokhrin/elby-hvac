@@ -30,14 +30,18 @@ jobs:
       - name: Prepare preview files
         run: |
           mkdir -p _site/mockups _site/content/images _site/content/current-homepage_files _site/fonts/Source_Serif_4
-          cp preview/index.html _site/index.html
+          sed 's|href="../content/images/favicon.ico"|href="content/images/favicon.ico"|' preview/index.html > _site/index.html
           cp mockups/vintage.html mockups/modern.html mockups/services.html mockups/reviews.html mockups/style.css _site/mockups/
           cp mockups/vintage-pipe.html mockups/vintage-pipe.css mockups/vintage-pipe.js _site/mockups/
           cp mockups/vintage-pipe-v2.html _site/mockups/
           cp mockups/modern-pipe.html mockups/modern-pipe.css _site/mockups/
-          cp 'content/images/logo.PNG' 'content/images/logo-cream.PNG' 'content/images/4.jpg' 'content/images/work pic 2.jpg' 'content/images/WhatsApp Image 2026-05-13 at 9.02.05 AM (3).jpeg' _site/content/images/
+          cp content/images/favicon.ico 'content/images/logo.PNG' 'content/images/logo-cream.PNG' 'content/images/4.jpg' 'content/images/work pic 2.jpg' 'content/images/WhatsApp Image 2026-05-13 at 9.02.05 AM (3).jpeg' _site/content/images/
           cp content/images/5.jpg content/images/6.jpg 'content/images/WhatsApp Image 2026-04-27 at 4.19.40 PM (2).JPG' 'content/images/WhatsApp Image 2026-03-16 at 3.15.12 PM (3).jpeg' _site/content/images/
           cp content/images/7.png content/images/8.webp content/images/9.webp content/images/10.webp _site/content/images/
+          cp content/images/main-1.png content/images/main-{2,3,4}.jpg _site/content/images/
+          cp content/images/residential-{2,7,9}.webp _site/content/images/
+          cp content/images/commercial-{4,9,11}.webp _site/content/images/
+          cp content/images/refrigeration-{2,3,5}.webp _site/content/images/
           cp content/images/7.png '_site/content/images/Cabinet Photo Sticker Removal.png'
           cp content/current-homepage_files/i04exa9ltbidveiv72bknd5ac4s3_8bOd.webp _site/content/current-homepage_files/
           cp fonts/NotoSans-VariableFont_wdth,wght.ttf fonts/NotoSans-OFL.txt _site/fonts/
