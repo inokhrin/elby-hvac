@@ -5,10 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>Elby’s — Modern pipe animation preview</title>
+    <title>Elby’s — Modern pipe panorama preview</title>
     <link rel="icon" href="../content/images/favicon.ico" sizes="16x16 32x32 48x48">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="vintage-pipe.css">
     <link rel="stylesheet" href="modern-pipe.css">
     <script src="vintage-pipe.js" defer></script>
 </head>
@@ -30,32 +29,33 @@
             <rect class="pipe-fitting pipe-start" width="10" height="13" rx="1" />
             <rect class="pipe-fitting pipe-end" width="10" height="13" rx="1" />
         </svg>
-    <header class="wrap site-header site-header--updated"><a class="brand" href="modern-pipe.html" aria-label="Elby's Heating and Cooling home"><img
+    <header class="wrap site-header site-header--updated"><a class="brand" href="modern-pipe-v2.html" aria-label="Elby's Heating and Cooling home"><img
                 src="../content/images/logo.PNG" width="1980" height="970" alt="Elby's Heating & Cooling"></a>
-        <nav aria-label="Main navigation"><a href="modern-pipe.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="#about">About Us</a><a
-                href="reviews.html">Reviews</a><a href="#contact">Contact</a><a class="header-call"
-            href="tel:+16048383440">Call (604) 838-3440</a><a href="https://clienthub.getjobber.com/client_hubs/7fed755e-a58d-40ae-a32a-76f897618acb/login/new?source=share_login">Client Login</a></nav>
+        <nav aria-label="Main navigation"><a href="modern-pipe-v2.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="#about">About Us</a><a
+                href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+            <div class="header-actions">
+                <span class="call-details header-contact"><a class="header-call" href="tel:+16048383440">Call (604) 838-3440</a> <span class="call-location">3-1333 Fort St</span></span>
+                <a href="https://clienthub.getjobber.com/client_hubs/7fed755e-a58d-40ae-a32a-76f897618acb/login/new?source=share_login">Client Login</a>
+            </div>
+        </nav>
     </header>
     <main id="main">
-        <section class="hero wrap" data-pipe-ports data-pipe-ghost>
+        <section class="hero hero--panorama" data-pipe-ports data-pipe-ghost>
             <span class="hero-pipe-port hero-pipe-port--top" aria-hidden="true"></span>
             <span class="hero-pipe-port hero-pipe-port--bottom" aria-hidden="true"></span>
-            <div class="hero-copy">
-                <!--<p class="eyebrow">Victoria, BC · Residential &amp; commercial</p>-->
-                <h1>HVAC and Refrigeration Services in<br/> Beautiful Victoria, British Columbia</h1>
-                <p class="intro">Heating, cooling and refrigeration service you can depend on. Proudly serving Greater
-                    Victoria and the Southern Gulf Islands.</p>
-                <div class="actions"><a class="button"
-                        href="https://clienthub.getjobber.com/hubs/7fed755e-a58d-40ae-a32a-76f897618acb/public/requests/2465666/embedded_new">Get
-                        an estimate <span aria-hidden="true">↗</span></a><a class="phone" href="tel:+16048383440">(604)
-                        838-3440</a></div>
-                <p class="emergency">24-hour emergency service available</p>
+            <img class="hero-panorama" src="../content/images/hero-pano.jpg"
+                width="2560" height="1222" alt="" fetchpriority="high">
+            <div class="wrap">
+                <div class="hero-copy">
+                    <h1>Local, Reliable HVAC Services in Victoria, British Columbia</h1>
+                    <p class="intro">Heating, cooling and refrigeration services you can depend on. Proudly serving Greater
+                        Victoria and the Southern Gulf Islands.</p>
+                    <div class="actions"><a class="button"
+                            href="https://clienthub.getjobber.com/hubs/7fed755e-a58d-40ae-a32a-76f897618acb/public/requests/2465666/embedded_new">Get
+                            an estimate <span aria-hidden="true">↗</span></a><span class="call-details"><a class="phone" href="tel:+16048383440">(604) 838-3440</a> <span class="call-location">3-1333 Fort St</span></span></div>
+                    <p class="emergency">24-hour emergency service available</p>
+                </div>
             </div>
-            <figure class="hero-photo"><img
-                    src="../content/images/main-4.jpg" width="916"
-                    height="600" alt="Installed rooftop HVAC equipment at a local property">
-                <!--<figcaption>Commercial rooftop HVAC installation, Victoria BC</figcaption>-->
-            </figure>
         </section>
         <section class="credentials" aria-label="Qualifications">
             <div class="wrap"><span>Red Seal Certified Technicians</span><span>Fully Licensed &amp;
@@ -66,7 +66,7 @@
                 <div>
                     <p class="eyebrow">What we do</p>
                     <h2>Expert care for every space.</h2>
-                    <p class="services-intro">From your family’s home to your daily business.<br>Installation, repair and maintenance.</p>
+                    <p class="services-intro">Whether you need help with your home furnace, your restaurant kitchen, <br> or your business' air conditioning system, Elby's has you covered.</p>
                 </div>
                 <a class="services-link" href="services.html">See all our services</a>
             </div>
@@ -81,19 +81,21 @@
                     <img src="../content/images/main-2.jpg" width="2256" height="4000"
                         alt="Mechanical room with insulated piping and ventilation ducts">
                     <h3 id="residential-card-title">Residential</h3>
-                    <p>Installation, service and maintenance to keep your indoor environment comfortable and healthy.
+                    <p>Installation, service and maintenance to keep your home comfortable.
                     </p>
                 </a>
                 <a class="service-card" href="services.html#refrigeration" aria-labelledby="refrigeration-card-title">
                     <img src="../content/images/main-1.png"
                         width="1471" height="875" alt="Twin-fan refrigeration unit inside a commercial cooler">
                     <h3 id="refrigeration-card-title">Refrigeration</h3>
-                    <p>Dependable refrigeration service for commercial clients, with expert troubleshooting and repair.
+                    <p>Dependable refrigeration service with expert maintenance, troubleshooting, and repair.
                     </p>
                 </a>
             </div>
         </section>
-        <section class="offers">
+        <section class="offers" data-pipe-ghost>
+            <span class="banner-pipe-port" data-pipe-edge="top" aria-hidden="true"></span>
+            <span class="banner-pipe-port" data-pipe-edge="bottom" aria-hidden="true"></span>
             <div class="wrap">
                 <p class="eyebrow">Our Special Offers</p>
                 <p><strong>10% off</strong><span>New-client discount</span></p>
@@ -110,13 +112,11 @@
             <img class="about-owner" src="../content/images/work%20pic%202.jpg" width="2736" height="3648"
                 alt="Elby’s owner wearing hearing protection beside mechanical pipework" loading="lazy" decoding="async">
             <div class="about-copy">
-                <p>Elby’s Heating and Cooling is dedicated to delivering expert service in Greater Victoria and the
-                    Southern Gulf Islands.</p>
-                <p>Our knowledgeable team installs, repairs and maintains HVAC systems for residential and commercial
-                    clients. We focus on personalized service tailored to your unique needs, ensuring your HVAC system
+                <p>As a local business, Elby's understands the importance of keeping your home comfortable and your HVAC systems running smoothly.</p>
+                <p>Our knowledgeable team installs, repairs, and maintains HVAC systems for residential and commercial
+                    clients. We focus on prompt, personalized service tailored to your unique needs, ensuring your HVAC system
                     operates reliably and efficiently year-round.</p>
-                <p>Trust Elby's for honest advice, quality workmanship, and dependable service that keeps your indoor
-                    environment comfortable and healthy.</p>
+                <p>Trust Elby's for honest advice, quality workmanship, and reliable service in Victoria and the Gulf Islands.</p>
             </div>
         </section>
         <section class="reviews section" id="reviews">
@@ -153,15 +153,17 @@
             <div>
                 <p class="eyebrow">Let’s get it sorted</p>
                 <h2>Ready when you need us.</h2>
-                <p>Plan an installation, arrange maintenance or get help with a repair.</p><a class="button"
+                <p>Get in touch with us to schedule an assessment, request a repair, or plan an installation.
+                <br/><strong>24-hour emergency
+                    service available</strong></p>
+                <a class="button"
                     href="https://clienthub.getjobber.com/hubs/7fed755e-a58d-40ae-a32a-76f897618acb/public/requests/2465666/embedded_new">Get
                     an estimate ↗</a>
+                    
             </div>
-            <address><a class="contact-phone" href="tel:+16048383440">(604) 838-3440</a><span>3 - 1333 Fort Street</span><br/>
-                <span>Victoria, BC</span><a
+            <address><a class="contact-phone" href="tel:+16048383440">(604) 838-3440</a><span class="contact-location">3 - 1333 Fort Street<br>Victoria, BC</span><a
                     href="mailto:David@elbysheatingandcooling.ca">David@elbysheatingandcooling.ca</a>
-                <p>Monday–Friday · 8:00 AM–4:30 PM<br>Saturday &amp; Sunday · Closed</p><strong>24-hour emergency
-                    service available</strong>
+                <p>Monday–Friday · 8:00 AM–4:30 PM<br>Saturday &amp; Sunday · Closed</p>
             </address>
         </section>
     </main>

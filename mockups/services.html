@@ -5,7 +5,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
+    <!-- For production, replace the noindex tag above with: <meta name="robots" content="index, follow"> -->
     <meta name="description" content="Residential HVAC, commercial HVAC and refrigeration services in Greater Victoria and the Southern Gulf Islands.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Elby’s Heating &amp; Cooling">
+    <meta property="og:title" content="Services | Elby’s Heating &amp; Cooling">
+    <meta property="og:description" content="Residential HVAC, commercial HVAC and refrigeration services in Greater Victoria and the Southern Gulf Islands.">
+    <meta name="twitter:card" content="summary">
     <title>Services | Elby’s Heating &amp; Cooling</title>
     <link rel="icon" href="../content/images/favicon.ico" sizes="16x16 32x32 48x48">
     <link rel="stylesheet" href="style.css">
@@ -22,9 +28,11 @@
             <a href="services.html" aria-current="page">Services</a>
             <a href="modern-pipe.html#about">About Us</a>
             <a href="reviews.html">Reviews</a>
-            <a href="modern-pipe.html#contact">Contact</a>
-            <a class="header-call" href="tel:+16048383440">Call (604) 838-3440</a>
-            <a href="https://clienthub.getjobber.com/client_hubs/7fed755e-a58d-40ae-a32a-76f897618acb/login/new?source=share_login">Client Login</a>
+            <a href="contact.html">Contact</a>
+            <div class="header-actions">
+                <span class="call-details header-contact"><a class="header-call" href="tel:+16048383440">Call (604) 838-3440</a> <span class="call-location">3-1333 Fort St</span></span>
+                <a href="https://clienthub.getjobber.com/client_hubs/7fed755e-a58d-40ae-a32a-76f897618acb/login/new?source=share_login">Client Login</a>
+            </div>
         </nav>
     </header>
     <main id="main">
@@ -68,6 +76,26 @@
                         <figcaption>HVAC maintenance</figcaption>
                     </figure>
                 </div>
+                <details class="service-more">
+                    <summary>
+                        <span class="service-more-show">See more of our work</span>
+                        <span class="service-more-hide">Hide</span>
+                    </summary>
+                    <div class="service-photos">
+                        <img src="../content/images/residential-1.webp" width="960" height="960" loading="lazy"
+                            alt="Furnace and ductwork fitted inside a narrow utility closet">
+                        <img src="../content/images/residential-4.webp" width="960" height="641" loading="lazy"
+                            alt="Technician servicing an outdoor unit with gauges and a refrigerant cylinder">
+                        <img src="../content/images/residential-8.jpg" width="1128" height="1999" loading="lazy"
+                            alt="Heating equipment and pipework in an unfinished utility room">
+                        <img src="../content/images/residential-3.webp" width="639" height="360" loading="lazy"
+                            alt="Technician checking equipment with handheld meters">
+                        <img src="../content/images/residential-5.jpg" width="700" height="466" loading="lazy"
+                            alt="Outdoor air conditioning units mounted in rows">
+                        <img src="../content/images/residential-6.jpg" width="612" height="408" loading="lazy"
+                            alt="Technician servicing a wall-mounted indoor air conditioner">
+                    </div>
+                </details>
             </div>
         </section>
 
@@ -100,6 +128,26 @@
                         <figcaption>Mechanical systems</figcaption>
                     </figure>
                 </div>
+                <details class="service-more">
+                    <summary>
+                        <span class="service-more-show">See more of our work</span>
+                        <span class="service-more-hide">Hide</span>
+                    </summary>
+                    <div class="service-photos">
+                        <img src="../content/images/commercial-3.webp" width="960" height="960" loading="lazy"
+                            alt="Service hoses and tools beside equipment on a flat roof">
+                        <img src="../content/images/commercial-1.webp" width="960" height="960" loading="lazy"
+                            alt="Two circulation pumps mounted side by side on insulated pipes">
+                        <img src="../content/images/commercial-10.webp" width="960" height="960" loading="lazy"
+                            alt="Overhead ductwork and pipes in a commercial mechanical room">
+                        <img src="../content/images/commercial-17.webp" width="960" height="960" loading="lazy"
+                            alt="Open rooftop unit with tools laid out beside it">
+                        <img src="../content/images/commercial-16.webp" width="960" height="960" loading="lazy"
+                            alt="Insulated mechanical piping above a red expansion tank">
+                        <img src="../content/images/commercial-19.webp" width="960" height="629" loading="lazy"
+                            alt="Large blue and grey HVAC unit on a roof">
+                    </div>
+                </details>
             </div>
         </section>
 
@@ -132,6 +180,20 @@
                         <figcaption>Refrigeration diagnostics</figcaption>
                     </figure>
                 </div>
+                <details class="service-more">
+                    <summary>
+                        <span class="service-more-show">See more of our work</span>
+                        <span class="service-more-hide">Hide</span>
+                    </summary>
+                    <div class="service-photos">
+                        <img src="../content/images/refrigeration-1.webp" width="960" height="640" loading="lazy"
+                            alt="Open refrigeration assembly showing its compressor and twin fans">
+                        <img src="../content/images/refrigeration-4.webp" width="960" height="960" loading="lazy"
+                            alt="Rooftop refrigeration unit with its service panel removed">
+                        <img src="../content/images/refrigeration-6.jpg" width="1496" height="1496" loading="lazy"
+                            alt="Long row of equipment and pipework on a commercial roof">
+                    </div>
+                </details>
             </div>
         </section>
 
@@ -145,6 +207,7 @@
             </div>
             <address>
                 <a class="contact-phone" href="tel:+16048383440">(604) 838-3440</a>
+                <span class="contact-location">3-1333 Fort St<br>Victoria, BC</span>
                 <strong>24-hour emergency service available</strong>
             </address>
         </section>
@@ -159,5 +222,4 @@
         </div>
     </footer>
 </body>
-
 </html>

@@ -1,4 +1,44 @@
 @font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-ExtraBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-SemiBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap
+}
+
+@font-face {
     font-family: "Noto Sans";
     src: url("../fonts/NotoSans-VariableFont_wdth,wght.ttf") format("truetype");
     font-style: normal;
@@ -6,15 +46,9 @@
     font-display: swap
 }
 
-@font-face {
-    font-family: "Source Serif 4";
-    src: url("../fonts/Source_Serif_4/SourceSerif4-VariableFont_opsz,wght.ttf") format("truetype");
-    font-style: normal;
-    font-weight: 200 900;
-    font-display: swap
-}
-
 :root {
+    --font-family: "Noto Sans", system-ui, sans-serif;
+    --font-menu: "Barlow", var(--font-family);
     --blue: #076ba4;
     --navy: #153b50;
     --gold: #f6bf25;
@@ -38,7 +72,7 @@ body {
     margin: 0;
     background: var(--cream);
     color: var(--ink);
-    font: 16px/1.65 "Noto Sans", system-ui, sans-serif
+    font: 16px/1.65 var(--font-family)
 }
 
 a {
@@ -196,7 +230,38 @@ h3 {
     text-decoration: none
 }
 
+.site-header nav > a,
+.site-header .header-call,
+.site-header .header-contact .call-location,
+.site-header .header-actions > a,
+.utility a {
+    font-family: var(--font-menu);
+    font-weight: 600
+}
+
+.call-details {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    line-height: 1.25;
+    white-space: nowrap
+}
+
+.header-contact {
+    flex-direction: row;
+    gap: 8px
+}
+
+.call-location {
+    font-size: .75rem;
+    font-weight: 400
+}
+
 .header-call {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     font-size: 14px;
     text-decoration: none;
     /* border-bottom: 2px solid var(--gold); */
@@ -242,8 +307,20 @@ h3 {
 }
 
 .phone {
+    display: inline-flex;
+    align-items: end;
+    min-height: 44px;
     font-size: 15px;
     font-weight: 650
+}
+
+.actions .call-details {
+    gap: 8px
+}
+
+.actions .phone {
+    align-items: center;
+    margin-block: -12px
 }
 
 .emergency {
@@ -265,12 +342,14 @@ h3 {
 
 .credentials {
     border-block: 1px solid var(--line);
+    font-family: var(--font-menu);
     font-size: 14px;
     font-weight: 650
 }
 
 .credentials .wrap {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     gap: 20px;
     padding-block: 19px
@@ -377,7 +456,7 @@ h3 {
 
 blockquote {
     margin: 0;
-    font: 20px/1.6 Georgia, serif
+    font: 20px/1.6 var(--font-family)
 }
 
 .quotes figcaption {
@@ -414,7 +493,11 @@ blockquote {
     font-size: 27px;
     font-weight: 700;
     text-decoration: none;
-    margin-bottom: 8px
+    margin-bottom: 12px
+}
+
+.contact-location {
+    display: block
 }
 
 .contact address p {
@@ -454,12 +537,12 @@ footer a {
 .vintage h1,
 .vintage h2,
 .vintage h3 {
-    font-family: "Source Serif 4", Georgia, serif;
+    font-family: var(--font-family);
     font-weight: 700
 }
 
 .vintage blockquote {
-    font-family: "Source Serif 4", Georgia, serif
+    font-family: var(--font-family)
 }
 
 .vintage .site-header {
@@ -590,7 +673,7 @@ footer a {
 }
 
 .issue {
-    font: italic 14px Georgia, serif
+    font: italic 14px var(--font-family)
 }
 
 .editorial .hero-copy {
@@ -606,7 +689,7 @@ footer a {
 }
 
 .editorial h1 {
-    font-family: Georgia, serif;
+    font-family: var(--font-family);
     font-weight: 400;
     font-size: clamp(2.8rem, 5.5vw, 5rem);
     line-height: 1.02;
@@ -615,7 +698,7 @@ footer a {
 
 .editorial h2,
 .editorial h3 {
-    font-family: Georgia, serif;
+    font-family: var(--font-family);
     font-weight: 400
 }
 
@@ -658,13 +741,13 @@ footer a {
     align-items: center;
     justify-content: center;
     text-align: center;
-    font: italic 20px/1.1 Georgia, serif;
+    font: italic 20px/1.1 var(--font-family);
     transform: rotate(9deg);
     margin-bottom: 22px
 }
 
 .editorial-note>p {
-    font: 20px/1.5 Georgia, serif
+    font: 20px/1.5 var(--font-family)
 }
 
 .editorial .actions {
@@ -694,7 +777,7 @@ footer a {
 }
 
 .editorial .number {
-    font: italic 18px Georgia, serif
+    font: italic 18px var(--font-family)
 }
 
 .editorial blockquote {
@@ -836,7 +919,7 @@ footer a {
 }
 
 .modern blockquote {
-    font: 17px/1.75 "Noto Sans", system-ui, sans-serif
+    font: 17px/1.75 var(--font-family)
 }
 
 .modern .contact-phone {
@@ -862,7 +945,7 @@ footer a {
         gap: 18px
     }
 
-    .header-call {
+    body:not(.modern) .header-contact {
         display: none
     }
 
@@ -1221,8 +1304,6 @@ footer a {
 
 .modern .utility a,
 .modern .site-header nav a,
-.modern .header-call,
-.modern .phone,
 .modern .services-link,
 .modern .offers a,
 .modern footer a {
@@ -1357,17 +1438,32 @@ footer a {
     width: 100%;
     aspect-ratio: 3 / 2;
     object-fit: cover;
+    object-position: center 38%;
     border-radius: 3px
 }
 
-@media (min-width: 481px) and (max-width: 820px) {
+.service-photos figcaption {
+    margin-top: 8px;
+    font-weight: 700
+}
+
+@media (min-width: 481px) and (max-width: 700px) {
     .service-photos {
         grid-template-columns: repeat(2, minmax(0, 1fr))
     }
 
-    .service-photos img:first-child:nth-last-child(3) {
-        grid-column: 1 / -1;
+    .service-photos figure:first-child {
+        grid-column: 1 / -1
+    }
+
+    .service-photos figure:first-child img {
         aspect-ratio: 2 / 1
+    }
+}
+
+@media (min-width: 701px) {
+    .service-photos {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
     }
 }
 
@@ -1379,11 +1475,6 @@ footer a {
 
     .service-copy h2 {
         grid-column: 1 / -1
-    }
-
-    .service-photos {
-        grid-auto-flow: column;
-        grid-auto-columns: minmax(0, 1fr)
     }
 }
 
@@ -1415,7 +1506,40 @@ footer a {
     white-space: nowrap
 }
 
-@media (max-width: 1000px) {
+/* Keep the main actions easy to read across the homepage concepts. */
+.site-header nav,
+.site-header .header-call,
+.site-header .header-contact .call-location,
+.site-header .header-actions > a,
+.utility a,
+.credentials .wrap,
+.modern .credentials .wrap,
+.hero .actions .button,
+.hero .actions .phone,
+.hero .emergency,
+.modern .hero .emergency,
+.contact .button,
+.contact h2+p,
+.contact address,
+.modern .contact address,
+.contact address strong,
+.modern .contact address strong,
+.services .services-link,
+.reviews .reviews-link,
+.offers a,
+.modern .offers a,
+.editorial .hero .actions .phone {
+    font-size: 18px
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px
+}
+
+@media (max-width: 1200px) {
     .modern .site-header--updated {
         flex-wrap: wrap;
         justify-content: center;
@@ -1432,14 +1556,291 @@ footer a {
         flex-wrap: wrap;
         gap: 4px 18px
     }
-
-    .modern .site-header--updated .header-call {
-        display: inline-flex
-    }
 }
 
 @media (max-width: 650px) {
+    .site-header nav {
+        flex-wrap: wrap;
+        gap: 4px 16px;
+        font-size: 16px
+    }
+
+    .modern .site-header nav {
+        font-size: 16px
+    }
+
     .modern .site-header--updated nav {
-        display: flex
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 4px
+    }
+
+    .modern .site-header--updated nav > a {
+        grid-column: span 2
+    }
+
+    .header-actions {
+        display: contents
+    }
+
+    .header-actions .header-contact {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        justify-content: center;
+        flex-direction: row;
+        gap: 8px
+    }
+
+    .modern .site-header--updated .header-actions > a {
+        grid-column: 5 / 7;
+        grid-row: 2;
+        justify-content: center
+    }
+
+    .header-actions .call-location {
+        white-space: nowrap
+    }
+
+    .hero .actions {
+        justify-content: center
+    }
+
+    .hero .actions .phone,
+    .hero .actions .call-location {
+        font-size: 18px
+    }
+
+    .hero .emergency,
+    .offers .wrap {
+        text-align: center
+    }
+
+    .offers a {
+        justify-content: center
+    }
+
+    .contact .button {
+        display: flex;
+        width: fit-content;
+        margin-inline: auto
+    }
+
+    .contact address {
+        text-align: center
+    }
+
+    .modern .contact address > a {
+        justify-content: center
+    }
+}
+
+@media (max-width: 360px) {
+    .modern .site-header--updated nav {
+        column-gap: 4px
+    }
+
+    .header-actions {
+        gap: 8px
+    }
+
+    .modern .header-actions .header-call {
+        padding-inline: 10px
+    }
+}
+
+/* Contact page */
+.contact-page {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+    align-items: start;
+    gap: 64px
+}
+
+.contact-page__form > p {
+    margin-top: 12px
+}
+
+.contact-page__form iframe {
+    display: block;
+    width: 100%;
+    height: 1050px;
+    margin-top: 24px;
+    border: 1px solid var(--line);
+    background: white
+}
+
+.contact-page__fallback {
+    font-size: 0.875rem
+}
+
+.contact-page__details address {
+    margin-top: 24px;
+    font-style: normal;
+    overflow-wrap: anywhere
+}
+
+.contact-page__details address p + p {
+    margin-top: 24px
+}
+
+@media (max-width: 760px) {
+    .contact-page {
+        grid-template-columns: 1fr;
+        gap: 48px
+    }
+
+    .contact-page__form iframe {
+        height: 1100px
+    }
+}
+
+.service-more {
+    margin-top: 20px;
+    border-top: 1px solid var(--line)
+}
+
+.service-more summary {
+    width: fit-content;
+    padding-block: 12px;
+    cursor: pointer;
+    font-weight: 700
+}
+
+.service-more summary:hover {
+    text-decoration: underline
+}
+
+.service-more summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px
+}
+
+.service-more:not([open]) .service-more-hide,
+.service-more[open] .service-more-show {
+    display: none
+}
+
+.service-more .service-photos {
+    margin-top: 8px
+}
+
+@media (max-width: 700px) {
+    .service-more {
+        display: none
+    }
+
+    .service-nav .services-link {
+        font-size: 1.125rem;
+        min-height: 48px
+    }
+}
+
+.service-photos.service-gallery {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 12px
+}
+
+.service-photos.service-gallery figure img {
+    display: block;
+    aspect-ratio: 4 / 3
+}
+
+.service-gallery-controls,
+.service-gallery-thumbnails {
+    display: flex;
+    align-items: center;
+    gap: 6px
+}
+
+.service-gallery-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.service-gallery-controls button:hover,
+.service-gallery-controls button[aria-current="true"] {
+    border-color: currentColor
+}
+
+.service-gallery-controls button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px
+}
+
+.service-gallery-thumbnails button {
+    width: clamp(44px, 12vw, 76px);
+    padding: 2px
+}
+
+.service-gallery-thumbnails button[aria-current="true"] {
+    box-shadow: inset 0 0 0 1px currentColor
+}
+
+.service-gallery-thumbnails img {
+    display: block;
+    height: auto;
+    aspect-ratio: 4 / 3
+}
+
+@media (min-width: 701px) {
+    .services-v2 .service-detail > .wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+        align-items: start;
+        gap: clamp(28px, 5vw, 72px)
+    }
+
+    .services-v2 .service-detail .service-copy {
+        grid-template-columns: minmax(0, 1fr);
+        margin-bottom: 0
+    }
+
+    .services-v2 #commercial > .wrap {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 4fr)
+    }
+
+    .services-v2 #commercial .service-copy {
+        grid-area: 1 / 2
+    }
+
+    .services-v2 #commercial .service-photos {
+        grid-area: 1 / 1
+    }
+
+    .service-photos.service-gallery {
+        grid-template-columns: minmax(0, 1fr) auto
+    }
+
+    .service-gallery-controls,
+    .service-gallery-thumbnails {
+        flex-direction: column;
+        align-items: stretch
+    }
+
+    .service-gallery-controls {
+        grid-area: 1 / 2
+    }
+
+    .services-v2 #commercial .service-gallery {
+        grid-template-columns: auto minmax(0, 1fr)
+    }
+
+    .services-v2 #commercial .service-gallery-controls {
+        grid-area: 1 / 1
+    }
+}
+
+@media (max-width: 700px) {
+    .service-photo-extra {
+        display: none
     }
 }

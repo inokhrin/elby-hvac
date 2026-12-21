@@ -45,6 +45,7 @@ jobs:
           cp content/images/7.png '_site/content/images/Cabinet Photo Sticker Removal.png'
           cp content/current-homepage_files/i04exa9ltbidveiv72bknd5ac4s3_8bOd.webp _site/content/current-homepage_files/
           cp fonts/NotoSans-VariableFont_wdth,wght.ttf fonts/NotoSans-OFL.txt _site/fonts/
+          cp fonts/Barlow-*.ttf fonts/Barlow-OFL.txt _site/fonts/
           cp fonts/Source_Serif_4/SourceSerif4-VariableFont_opsz,wght.ttf _site/fonts/Source_Serif_4/
           cp fonts/Source_Serif_4/OFL.txt _site/fonts/Source_Serif_4/
 
