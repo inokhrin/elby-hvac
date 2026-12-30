@@ -1844,3 +1844,53 @@ footer a {
         display: none
     }
 }
+
+/* Service photo hover and request links */
+.service-detail .service-photo {
+    display: block;
+    overflow: hidden;
+    border-radius: 3px
+}
+
+.service-detail .service-photo img {
+    display: block;
+    transition: transform 250ms ease
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .service-detail .service-photo:hover img {
+        transform: scale(1.04)
+    }
+}
+
+.service-actions {
+    position: relative;
+    margin-top: 20px;
+    border-top: 1px solid var(--line)
+}
+
+.service-actions .service-more {
+    margin-top: 0;
+    border-top: 0
+}
+
+.service-request {
+    position: absolute;
+    top: 12px;
+    right: 0;
+    font-weight: 700;
+    text-align: right
+}
+
+@media (max-width: 700px) {
+    .service-actions {
+        display: flex;
+        justify-content: center
+    }
+
+    .service-request {
+        position: static;
+        padding-block: 12px;
+        text-align: center
+    }
+}
